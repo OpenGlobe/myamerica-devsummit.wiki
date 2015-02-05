@@ -1,7 +1,7 @@
 How to create a new session on website
 ===================================
 
-1. Create an issue on [GitHUB Issue Page](https://github.com/OpenGlobe/myamerica-devsummit/issues)
+1. Create an issue on [GitHUB Issue Page](https://github.com/OpenGlobe/myamerica-devsummit/)
 2. Label the issue as both "myamerica" and "proposed session"
 3. Check the website in [sessions section](http://openglobe.github.io/myamerica-devsummit/#sessions), your session should be added automatically. 
 
